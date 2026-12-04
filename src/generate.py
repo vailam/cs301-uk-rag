@@ -97,3 +97,26 @@ def build_result(reply, chunks):
         "refused": False,
     }
 
+def generate_answer(question, chunks=None):
+    if chunks is None:
+        reply = ask_model(BASELINE_PROMPT, f"Question: {question}")
+        return build_result(reply, [])
+
+    if not chunks:
+        return {
+            "answer": REFUSAL_ANSWER,
+            "citations": [],
+            "refused": True,
+        }
+
+    passages = "\n\n".join(
+        f"[{chunk['chunk_id']}]\n{chunk['text']}"
+        for chunk in chunks
+    )
+
+    reply = ask_model(
+        RAG_PROMPT,
+        f"Passages:\n{passages}\n\nQuestion: {question}",
+    )
+
+    return build_result(reply, chunks)
