@@ -47,7 +47,6 @@ LOADED = {}
 def load_model():
     if "model" not in LOADED:
         if not MODEL_PATH.exists():
-            print("Downloading the model (about 2 GB)...")
             hf_hub_download(
                 MODEL_REPO,
                 MODEL_PATH.name,
@@ -57,7 +56,7 @@ def load_model():
         LOADED["model"] = Llama(
             model_path=str(MODEL_PATH),
             n_ctx=4096,
-            n_gpu_layers=-1
+            n_gpu_layers=-1,
             verbose=False,
         )
 
@@ -67,7 +66,7 @@ def ask_model(system_prompt, user_message):
     reply = load_model().create_chat_completion(
         messages=[
             {"role": "system", "content": system_prompt},
-            ("role": "user", "content": user_message),
+            {"role": "user", "content": user_message},
         ],
         max_tokens=MAX_TOKENS,
         temperature=TEMPERATURE,
