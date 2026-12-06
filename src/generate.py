@@ -23,14 +23,20 @@ REFUSAL = "INSUFFICIENT_EVIDENCE"
 REFUSAL_ANSWER = "I can't answer this from the information available."
 
 # Prompt for no outside information
-RAG_PROMPT = f"""You answer questions about University of Kentucky academic policies.
-Use ONLY the passages provided. Do not guess or use outside knowledge.
-Answer in at most three sentences, including any numbers or deadlines.
-If the passages do not contain enough information, answer exactly {REFUSAL}.
+RAG_PROMPT = """You answer questions about University of Kentucky academic policies.
 
-Reply in this format:
-ANSWER: <answer>
-SOURCES: <ids of the passages you used, e.g. grading-p007-c004>"""
+Use only the provided passages as evidence.
+Answer the question directly and concisely.
+If one or more passages support an answer, provide that answer.
+Not every passage needs to be relevant.
+Do not add unsupported information.
+
+If the passages support an answer, respond using this format:
+ANSWER: Your answer in at most three sentences.
+SOURCES: The exact IDs of passages supporting your answer.
+
+If the passages do not contain sufficient evidence to answer the question, respond only with:
+INSUFFICIENT_EVIDENCE"""
 
 # Prompt for any info accessable
 BASELINE_PROMPT = f"""You answer questions about University of Kentucky academic policies.
