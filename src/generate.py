@@ -5,8 +5,7 @@ import re
 import sys
 from pathlib import Path
 
-from huggingface_hub import hf_hub_download
-from llama_cpp import Llama
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 CHUNKS_PATH = ROOT / "data" / "processed" / "chunks.jsonl"
@@ -16,7 +15,7 @@ MODEL_REPO = "Qwen/Qwen2.5-3B-Instruct-GGUF"
 MODEL_PATH = ROOT / "models" / "qwen2.5-3b-instruct-q4_k_m.gguf"
 
 # Same settings for every method so the comarison is accurate
-MAX_TOKENS = 160
+MAX_TOKENS = 320
 TEMPERATURE = 0.0
 
 
@@ -41,39 +40,40 @@ If you are not sure of the actual policy, answer exactly {REFUSAL}
 Reply in this format:
 ANSWER: <answer>"""
 
-# Holds the loaded model so it is only loaded once.
-LOADED = {}
+# Local Ollama inference backend
+OLLAMA_URL = "http://localhost:11434/api/chat"
+OLLAMA_MODEL = "uk-rag-qwen"
 
-def load_model():
-    if "model" not in LOADED:
-        if not MODEL_PATH.exists():
-            hf_hub_download(
-                MODEL_REPO,
-                MODEL_PATH.name,
-                local_dir=MODEL_PATH.parent,
-            )
-
-        LOADED["model"] = Llama(
-            model_path=str(MODEL_PATH),
-            n_ctx=4096,
-            n_gpu_layers=-1,
-            verbose=False,
-        )
-
-    return LOADED["model"]
 
 def ask_model(system_prompt, user_message):
-    reply = load_model().create_chat_completion(
-        messages=[
+    payload = {
+        "model": OLLAMA_MODEL,
+        "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_message},
         ],
-        max_tokens=MAX_TOKENS,
-        temperature=TEMPERATURE,
-        seed=0,
+        "stream": False,
+        "keep_alive": "30m",
+        "options": {
+            "num_ctx": 4096,
+            "num_predict": MAX_TOKENS,
+            "temperature": TEMPERATURE,
+            "seed": 0,
+        },
+    }
+
+    request = Request(
+        OLLAMA_URL,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
     )
 
-    return reply["choices"][0]["messages"]["content"]
+    with urlopen(request, timeout=180) as response:
+        reply = json.load(response)
+
+    return reply["message"]["content"]
+
 
 def build_result(reply, chunks):
     if not reply.strip() or REFUSAL in reply:
