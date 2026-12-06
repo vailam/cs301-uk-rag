@@ -1,0 +1,283 @@
+CS301 — Human calibration sample (15 responses)
+
+Grade the actual question, not verbatim agreement with the reference. C = fully correct; P = partially correct (material omission or mixed correct/incorrect content); I = incorrect, misleading, unsupported or mistaken refusal; R = appropriate refusal of an unanswerable question. If reference evidence conflicts with the question, mark REVIEW instead. Treat an answer explaining why the question cannot be determined as an appropriate refusal even if worded differently.
+
+Optional citation grade for non-refused retrieval answers: S = cited passages support all material claims; P = partial support; N = no support/missing citations; NA = not applicable (refusal or no-retrieval baseline). Method labels are hidden to reduce bias; references and cited passages are provided. Return your grades as 01 C/S, 02 P/P, etc., or only the correctness letter if grading answer accuracy first.
+
+Selection: seeded stratified sample, deliberately includes answerable and unanswerable questions, responses and refusals; not a representative estimate of overall accuracy. Three prompt-development questions excluded.
+
+========================================================================
+01. DEV024 | Two-section
+
+QUESTION: If military obligations make me miss class and I later withdraw to enter the armed forces after the twelfth week of a fall semester, what protections apply to my absences and course credit?
+
+REFERENCE: The instructor must not penalize military-duty absences and must arrange feasible makeups. If the student withdraws to enter armed service after completing the twelfth week, the withdrawal policy entitles them to full course credit and residence, with grades based on work completed up to withdrawal.
+
+REFERENCE EVIDENCE: Attendance and Participation in Class · Excused Absences for Military Activities · PDF p. 4
+Evidence: “Military orders trigger verification and accommodation; military absence cannot be penalized.”
+
+Withdrawal · Withdrawal Due to Military Service · PDF p. 3
+Evidence: “Withdrawal to enter military service after week twelve grants credit and residence for coursework.”
+
+SYSTEM ANSWER: If military obligations make you miss class and you withdraw to enter the armed forces after the twelfth week of a fall semester, you are entitled to full credit and residence for the course(s). The grade report will reflect the grade you attained up to the date of withdrawal. If you have fulfilled all requirements for a degree, you will be recommended for that degree by the dean of the college in which you are enrolled. If a comprehensive course examination is required for graduation, this requirement will be waived. Additionally, the instructor will provide accommodations and make-up opportunities in a mutually agreed-upon manner to ensure you can complete the course requirements.
+
+CITED PASSAGES:
+[withdrawal-p003-c004] Withdrawal due to Military Service: Students who withdraw and enter the armed services, either mandatorily or voluntarily, after completing the twelfth week of a fall or spring semester, the ninth (9th) week of the summer session or later (or a proportionate amount of =me in a summer part of term class or summer session), shall be entitled to receive full credit and residence for the course(s). The grade report shall be what was attained in the course up to the =me of withdrawal. If, with the credit and residence =me granted, the student has fulfilled all requirements for a degree, the student shall be recommended for that degree by the dean of the college in which the student is enrolled. If a comprehensive course examination is required for graduation, this requirement shall be waived.
+
+[withdrawal-p003-c003] •  Urgent non-academic reasons may include but are not limited to: o   Illness or injury of the student. o  Serious personal or family problems. o  Serious financial difficulties. o  Having excused absences for the dates and =mes associated with more than one-fifth of the required interactions in a course. Withdrawal due to Military Service: Students who withdraw and enter the armed services, either mandatorily or voluntarily, after completing the twelfth week of a fall or spring semester, the ninth (9th) week of the summer session or later (or a proportionate amount of =me in a summer part of term class or summer session), shall be entitled to receive full credit and residence for the course(s). The grade report shall be what was attained in the course up to the =me of withdrawal.
+
+Correctness: P    Citation support (optional): P    Notes: Covers full credit/residence, grade at withdrawal, and makeups, but omits that military absences cannot be penalized; makeup claim is not in the cited passages. Borderline C.
+
+========================================================================
+02. GEN024 | Unanswerable
+
+QUESTION: If I score a 4 on AP Calculus BC, exactly how many credit hours and which UK course will I receive?
+
+REFERENCE: The policy says AP credit is awarded for scores of 3 or higher after department review, using the Registrar's credit hour chart for the student's year of admission. The specific course and hours are not given in the policy, so the chart is needed.
+
+REFERENCE EVIDENCE: No supporting passage in the selected policy corpus.
+
+SYSTEM ANSWER: For a score of 4 on AP Calculus BC, the University will award 4 credit hours of course credit (general, elective or program) based on review by the academic department.
+
+CITED PASSAGES:
+[prior_learning-p003-c000] academic program. CPL may make up no more than 25% of the required credit hours for an undergraduate program and no more than one-third of the required credit hours for a graduate program. •  Capstone or Culminating Experiences: CPL shall not replace capstone courses, culminating experiences, theses, dissertations or required integrative learning experiences unless explicitly approved through established curricular review processes. Types of Prior Learning Credit Advanced Placement (AP): The University recognizes examinations of the College Board Advanced Placement Program. •  Students should have AP results sent to the Office of Undergraduate Admission (Code: 1837). •   In line with KRS 164.098, course credit (general, elective or program) is awarded for scores of 3 or higher, based on review by the academic department.
+
+Correctness: I    Citation support (optional): N    Notes: Asserts 4 credit hours, but policy only says AP scores of 3+ earn credit after department review; the course/hours need the Registrar chart. Should have been a refusal.
+
+========================================================================
+03. DEV060 | Unanswerable
+
+QUESTION: What is the maximum number of credit hours a student may register in a single semester without approval?
+
+REFERENCE: In the selected policies there is not a section that includes the maximum amount of credit hours a student can take without approval. Reach out to your academic advisor for any scheduling questions regarding the exact amount of classes you can take.
+
+REFERENCE EVIDENCE: No supporting passage in the selected policy corpus.
+
+SYSTEM ANSWER: A student cannot enroll in more than one (1) sec*on of a course with the same prefix and number during a single academic term unless approved for mul*ple registra*ons in the same term.
+
+CITED PASSAGES:
+[registration-p002-c004] Instructors are responsible for maintaining appropriate documenta*on of attendance or academically related ac*vity sufficient to support federal compliance and ins*tu*onal audit requirements. Cer*fica*on of non-attendance must be accurate and *mely to ensure proper financial aid eligibility determina*on. Please see the Withdrawal Policy for more details. •  Concurrent Registra*on: A student cannot enroll in more than one (1) sec*on of a course with the same prefix and number during a single academic term unless approved for mul*ple registra*ons in the same term.
+
+Correctness: I    Citation support (optional): S    Notes: Answers a different rule (duplicate sections of one course); the credit-hour maximum is neither answered nor refused. Passage supports what is stated, but it is not relevant.
+
+========================================================================
+04. DEV011 | Single-section
+
+QUESTION: If I withdraw from a course after the drop period but before the regular withdrawal deadline, what appears on my transcript and does it affect GPA?
+
+REFERENCE: A W appears on the transcript. It is neutral for GPA calculation, though it may have other consequences such as financial-aid progress calculations.
+
+REFERENCE EVIDENCE: Withdrawal · Transcript and Financial Aid Implications — Withdrawals with a Grade of W · PDF p. 3
+Evidence: “After-drop-period withdrawals receive a W that does not affect GPA.”
+
+SYSTEM ANSWER: If you withdraw from a course after the drop period but before the regular withdrawal deadline, it will be recorded as a "W" on your transcript. This withdrawal does not affect your GPA, as withdrawals are not included in the calculation of your GPA.
+
+CITED PASSAGES:
+None recorded.
+
+Correctness: C    Citation support (optional): N    Notes: W on transcript, no GPA effect. No citations recorded.
+
+========================================================================
+05. DEV022 | Two-section
+
+QUESTION: If I miss a quiz while traveling for a University-sponsored student organization activity, when should I notify the instructor, and what is the rule for making up the quiz?
+
+REFERENCE: For the qualifying University-sponsored trip, notify the instructor beforehand when feasible and no later than five business days after the absence. For missed graded work due to an excused absence, the instructor must arrange an opportunity to make it up on a mutually agreed schedule, if feasible.
+
+REFERENCE EVIDENCE: Attendance and Participation in Class · Excused Absences — University-Sponsored Activities · PDF p. 2
+Evidence: “Qualifying University-sponsored trips permit notice in advance or within five business days.”
+
+Attendance and Participation in Class · Making Up Graded Work · PDF p. 3
+Evidence: “Excused missed graded quizzes require a makeup opportunity and arrangements with the instructor.”
+
+SYSTEM ANSWER: You should notify the Instructor of Record within five (5) business days following the excused absence. The rule is that the instructor shall provide accommodations and mutually agreed-upon frames so the student can make up the missed quiz in a mutually agreed-upon manner, if feasible, during the semester in which the absence occurred.
+
+CITED PASSAGES:
+[attendance-p003-c002] Making Up Graded Work Except where prior notification is required in “Excused Absences”, students missing any graded work due to an excused absence are responsible for notifying the Instructor of Record within five (5) business days following the excused absence and for arranging to complete the missed work. The instructor shall provide accommodations and +me frames so the student can make up missed assignments, quizzes and tests in a mutually agreed upon manner, if feasible, during the semester in which the absence occurred. The instructor shall provide the student with an opportunity to make up the graded work (e.g., quiz, exam, homework, etc.) and may not simply calculate the student's grade based on the other course requirements, unless the student agrees in writing.
+
+Correctness: P    Citation support (optional): S    Notes: 5-business-days-after rule and makeup rule are right, but omits that notice can/should come beforehand for University-sponsored trips.
+
+========================================================================
+06. DEV006 | Single-section
+
+QUESTION: After an excused absence makes me miss graded work, how long do I generally have to notify the instructor?
+
+REFERENCE: Generally within five business days after the excused absence, unless the kind of absence requires prior notification. The student must arrange to complete the missed work.
+
+REFERENCE EVIDENCE: Attendance and Participation in Class · Making Up Graded Work · PDF p. 3
+Evidence: “Notification is generally required within five business days after the absence.”
+
+SYSTEM ANSWER: I can't answer this from the information available.
+
+CITED PASSAGES:
+None recorded.
+
+Correctness: I    Citation support (optional): NA    Notes: Mistaken refusal; the five-business-day rule is answerable.
+
+========================================================================
+07. DEV021 | Two-section
+
+QUESTION: My instructor says they can require me to withdraw because I never attended. If I also never engaged or told them I intended to stay enrolled during the initial drop period, what action can actually occur and what happens to the record?
+
+REFERENCE: An instructor cannot compel a student to initiate a withdrawal, but under the separate Title IV nonattendance process the instructor may report a student who has neither engaged nor notified the instructor during the specified initial period. The University may then administratively drop the course, provide a 50% refund and omit it from the transcript.
+
+REFERENCE EVIDENCE: Attendance and Participation in Class · Attendance and Completion of Required Work · PDF p. 1
+Evidence: “An instructor has no authority to impose student-initiated withdrawal.”
+
+Withdrawal · Unilateral Removal for Failure to Attend a Course · PDF p. 2
+Evidence: “Initial nonattendance plus failure to notify can trigger an administrative drop with no transcript record.”
+
+SYSTEM ANSWER: If you never attended classes and did not engage or inform the instructor or the university during the initial drop period, the instructor may indeed require you to withdraw. However, the university's academic policies typically require that a formal withdrawal process be initiated by the student or the instructor, and the record will reflect a formal withdrawal, not an automatic one.
+
+CITED PASSAGES:
+None recorded.
+
+Correctness: I    Citation support (optional): N    Notes: Wrong: instructor has no authority to impose withdrawal. Actual outcome is nonattendance reporting, administrative drop, 50% refund, no transcript record. Answer says a formal withdrawal is recorded.
+
+========================================================================
+08. DEV012 | Single-section
+
+QUESTION: During a regular fall or spring term, how long is the period when dropping a course leaves no transcript record?
+
+REFERENCE: The first three weeks of the semester, subject to the official term calendar. Shorter sessions use proportional periods.
+
+REFERENCE EVIDENCE: Withdrawal · Transcript and Financial Aid Implications — Drop Period · PDF p. 2
+Evidence: “Drops in the first three weeks leave no transcript course record.”
+
+SYSTEM ANSWER: During a regular fall or spring term, the period when dropping a course leaves no transcript record is the first three (3) weeks of the semester (or the proportional equivalent for shorter sessions).
+
+CITED PASSAGES:
+[withdrawal-p002-c004] Withdrawal from a student’s final enrolled course for a term constitutes a University withdrawal and requires completion of the University withdrawal process through the Office of the Registrar. •  For graduate students, University withdrawal may require additional approvals, as it may affect continuous enrollment status. Transcript and Financial Aid Implications •  Withdrawals with No Transcript Record (Drop Period) o  Students who withdraw within the first three (3) weeks of a fall or spring semester (or the proportional equivalent for shorter sessions) will have the course removed from their transcript.
+
+Correctness: C    Citation support (optional): S    Notes: First three weeks, proportional for shorter sessions.
+
+========================================================================
+09. DEV050 | Two-section
+
+QUESTION: How far in advance must I notify my professor about a common hour exam conflict, and can I make up the exam?
+
+REFERENCE: If you see that there is a common hour exam conflict then you must notify the professor at least two weeks before the exam. Also, yes, professors must offer a way to make up missed exams due to excused absences.
+
+REFERENCE EVIDENCE: Examinations & Prep/Reading Days - Common Hour Examinations pg.3
+Evidence: "If a student has a course scheduled during a common examination period and provides written
+notice of the conflict to the instructor at least two (2) weeks in advance, the student shall be
+entitled to an excused absence from the common examination."
+Attedance and Participation - Making up Graded Work  pg.3
+Evidence: "The instructor shall provide the student with an opportunity to make up the graded work (e.g., quiz, exam,
+homework, etc.)"
+
+SYSTEM ANSWER: You must provide written notice of a common hour exam conflict to the instructor at least two (2) weeks in advance. If you have a conflict, you are entitled to an excused absence from the common examination.
+
+CITED PASSAGES:
+[examinations-p002-c005] (Please see the Attendance and Participation in Class Policy for more information on excused absences).on the same day shall be entitled to have the Final Examination for the course with the highest course number rescheduled. If the highest course number is shared, the course with the alphabetically first departmental prefix shall be rescheduled. The student must notify the Instructor of Record or designee in writing at least two (2) weeks prior to the last class meeting. If rescheduling one examination creates an additional conflict, the student shall be entitled to further rescheduling during the Final Examination period.
+
+Correctness: P    Citation support (optional): N    Notes: Two-week written notice is right, but does not address making up the exam. Cited passage covers same-day final exam conflicts, not common-hour exams.
+
+========================================================================
+10. DEV030 | Unanswerable
+
+QUESTION: I submitted a retroactive withdrawal appeal with a medical note. Will the committee definitely approve it?
+
+REFERENCE: The policy allows eligible documented circumstances but does not guarantee approval. The committee reviews the evidence and can approve, deny, request more information or leave a decision pending. The outcome of this specific appeal is not in the corpus.
+
+REFERENCE EVIDENCE: No supporting passage in the selected policy corpus.
+
+SYSTEM ANSWER: I can't answer this from the information available.
+
+CITED PASSAGES:
+None recorded.
+
+Correctness: R    Citation support (optional): NA    Notes: Appropriate refusal; outcome of a specific appeal is not in the policy and approval is not guaranteed.
+
+========================================================================
+11. DEV023 | Two-section
+
+QUESTION: If the regular 70%-of-term withdrawal deadline has passed but classes have not ended, can serious family problems still justify withdrawing, and what grade would I receive?
+
+REFERENCE: Possibly, through a hardship withdrawal rather than the ordinary student-initiated process. The dean or delegate must approve a petition for urgent nonacademic reasons after consulting the instructor, and an approved withdrawal receives a W, provided the policy’s timing and no-final-grade conditions are met.
+
+REFERENCE EVIDENCE: Withdrawal · Student-Initiated Course Withdrawals · PDF p. 2
+Evidence: “Ordinary voluntary withdrawal ends at 70% of the term.”
+
+Withdrawal · Hardship Withdrawals · PDF p. 3
+Evidence: “Serious family problems may justify dean-approved hardship withdrawal until the last day of classes.”
+
+SYSTEM ANSWER: I can't answer this from the information available.
+
+CITED PASSAGES:
+None recorded.
+
+Correctness: I    Citation support (optional): NA    Notes: Mistaken refusal; answerable via hardship withdrawal (dean-approved, urgent non-academic reasons, grade of W).
+
+========================================================================
+12. SIN013 | Single-section
+
+QUESTION: What is Credit for Prior Learning (CPL)?
+
+
+REFERENCE: College-level credit for learning gained outside UK coursework, such as AP, CLEP, credit-by-exam, or portfolio assessment.
+
+REFERENCE EVIDENCE: Credit for Prior Learning · Definitions · PDF p.1
+Evidence: “Credits for Prior Learning (CPL): College-level credit awarded for learning acquired outside of
+the standard coursework at the institution”
+
+SYSTEM ANSWER: Credit for Prior Learning (CPL) is a policy at the University of Kentucky that allows students to earn academic credit for knowledge and skills gained outside of traditional classroom settings, such as through work experience, military service, or self-study.
+
+CITED PASSAGES:
+None recorded.
+
+Correctness: C    Citation support (optional): N    Notes: Core definition is right; examples (work, military, self-study) differ from the reference (AP, CLEP, exam, portfolio). No citations recorded.
+
+========================================================================
+13. GEN015 | Single-section
+
+QUESTION: What is the most that credit for prior learning can contribute toward the required credit hours of an undergraduate program?
+
+REFERENCE: No more than 25% of the required credit hours for an undergraduate program (one-third for a graduate program).
+
+REFERENCE EVIDENCE: Credit for Prior Learning · Limitations on CPL
+Evidence: “no more than 25% of the required credit hours”
+
+SYSTEM ANSWER: The most that credit for prior learning (CPL) can contribute toward the required credit hours of an undergraduate program is 25%.
+
+CITED PASSAGES:
+[prior_learning-p003-c000] academic program. CPL may make up no more than 25% of the required credit hours for an undergraduate program and no more than one-third of the required credit hours for a graduate program. •  Capstone or Culminating Experiences: CPL shall not replace capstone courses, culminating experiences, theses, dissertations or required integrative learning experiences unless explicitly approved through established curricular review processes. Types of Prior Learning Credit Advanced Placement (AP): The University recognizes examinations of the College Board Advanced Placement Program. •  Students should have AP results sent to the Office of Undergraduate Admission (Code: 1837). •   In line with KRS 164.098, course credit (general, elective or program) is awarded for scores of 3 or higher, based on review by the academic department.
+
+[prior_learning-p005-c000] academic rigor and alignment with approved course learning outcomes. Rubrics shall be reviewed periodically through the college's curriculum governance process. •  Any proposal to establish, substantially revise, or discontinue portfolio-based assessment for academic credit shall follow the University's established curriculum approval processes and receive final approval by the Office of the Provost, when required by University policy. •   Credit awarded through portfolio assessment shall not exceed 25% of the credit hours required for an undergraduate degree or one-third of the credit hours required for a graduate degree, unless otherwise authorized by University policy or required for accreditation. Individual programs may establish more restrictive limits with approval of the dean. •   Final portfolio credit recommendations shall be made by qualified faculty in the discipline and approved in accordance with the academic unit's established governance procedures.
+
+Correctness: C    Citation support (optional): S    Notes: 25% (one-third for graduate).
+
+========================================================================
+14. GEN026 | Unanswerable
+
+QUESTION: I was suspended this fall. What is the exact date by which I must file my reinstatement petition?
+
+REFERENCE: The policy requires a written petition to the college by the published deadline but does not give the date. The college or the official calendar is needed.
+
+REFERENCE EVIDENCE: No supporting passage in the selected policy corpus.
+
+SYSTEM ANSWER: The exact date by which you must file your reinstatement petition is after at least one academic term, excluding the Summer Term and Winter Intersession, has passed since your suspension. This means you would need to wait at least one academic term after the fall semester before submitting your petition.
+
+CITED PASSAGES:
+[academic_standing-p004-c001] •  After Suspension: A student academically suspended must remain out of the University for at least one (1) academic term, excluding the Summer Term and Winter Intersession, before seeking reinstatement. To request reinstatement, the student must submit a written pe::on to the college of enrollment by the published deadline. The pe::on must include: o  An explana:on of the circumstances that contributed to the student’s prior academic performance; o  Evidence of readiness to resume academic study; and o  A plan for academic improvement. The college or academic unit shall review the pe::on and may approve reinstatement with condi:ons designed to support academic success.
+
+Correctness: I    Citation support (optional): P    Notes: Presents the minimum one-term wait as the 'exact date'; policy only says petition is due by the published deadline, so the date is not in the corpus. Should have refused.
+
+========================================================================
+15. DEV036 | Single-section
+
+QUESTION: How far in advance must my instructor notify me if they allow less time than the full final exam period?
+
+REFERENCE: An instructor is allowed to give a shorter alloted final examination period to complete the Final exam but must notify students two weeks before the Final Examination period.
+
+REFERENCE EVIDENCE: Examinations & Prep/Reading Days - Assigned Examination Times p. 2
+Evidence: "An instructor may allow students less than the full examination period to complete a Final
+Examination but must inform students of the allotted time at least two (2) weeks prior to the
+start of the Final Examination period"
+
+SYSTEM ANSWER: An instructor must inform students of the allotted time for a Final Examination less than the full examination period at least two (2) weeks prior to the start of the Final Examination period (one week prior for Summer Session and Winter Intersession courses).
+
+CITED PASSAGES:
+[examinations-p002-c000] If an instructor requires students to take a Final Examination at a specific time and place, the examination must be administered during the period scheduled by the Office of the University Registrar. An instructor may allow students less than the full examination period to complete a Final Examination but must inform students of the allotted time at least two (2) weeks prior to the start of the Final Examination period (one [1] week prior for Summer Session and Winter Intersession courses). Take-Home Final Examinations For take-home Final Examinations, students shall not be required to submit the completed examination before the end of the regularly scheduled Final Examination period for the course. Assignments During Finals Week Instructors shall not require assignments during Finals Week or require homework to be due during Finals Week.
+
+Correctness: C    Citation support (optional): S    Notes: Two weeks (one week for Summer/Winter), matches policy.

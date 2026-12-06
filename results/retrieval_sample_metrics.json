@@ -1,0 +1,1183 @@
+{
+  "sample_size": 24,
+  "annotation": "AI-assisted manual evidence-group mapping; stratified seed 301; 12 questions per answerable category",
+  "gold_groups": {
+    "SIN009": [
+      [
+        "syllabus-p001-c004"
+      ]
+    ],
+    "SIN021": [
+      [
+        "prior_learning-p002-c001"
+      ]
+    ],
+    "SIN016": [
+      [
+        "prior_learning-p002-c002"
+      ]
+    ],
+    "GEN002": [
+      [
+        "grading-p005-c005",
+        "grading-p005-c006"
+      ]
+    ],
+    "GEN004": [
+      [
+        "attendance-p002-c005",
+        "attendance-p002-c006"
+      ]
+    ],
+    "DEV032": [
+      [
+        "academic_standing-p002-c004"
+      ]
+    ],
+    "GEN003": [
+      [
+        "grading-p006-c005",
+        "grading-p006-c006"
+      ]
+    ],
+    "DEV033": [
+      [
+        "academic_standing-p002-c005"
+      ]
+    ],
+    "DEV009": [
+      [
+        "examinations-p002-c003",
+        "examinations-p002-c004",
+        "examinations-p002-c005"
+      ]
+    ],
+    "SIN010": [
+      [
+        "syllabus-p001-c005"
+      ]
+    ],
+    "DEV045": [
+      [
+        "attendance-p003-c000",
+        "attendance-p003-c001"
+      ]
+    ],
+    "GEN007": [
+      [
+        "withdrawal-p003-c001"
+      ]
+    ],
+    "GEN022": [
+      [
+        "registration-p002-c001",
+        "registration-p002-c002"
+      ],
+      [
+        "attendance-p003-c002",
+        "attendance-p003-c003"
+      ]
+    ],
+    "DEV048": [
+      [
+        "attendance-p001-c005"
+      ],
+      [
+        "examinations-p003-c002"
+      ]
+    ],
+    "DEV019": [
+      [
+        "withdrawal-p002-c003"
+      ],
+      [
+        "withdrawal-p003-c000"
+      ]
+    ],
+    "DEV023": [
+      [
+        "withdrawal-p002-c003"
+      ],
+      [
+        "withdrawal-p003-c001",
+        "withdrawal-p003-c002"
+      ]
+    ],
+    "GEN023": [
+      [
+        "grading-p002-c005"
+      ],
+      [
+        "retroactive_withdrawal-p001-c002",
+        "retroactive_withdrawal-p001-c003"
+      ]
+    ],
+    "DEV049": [
+      [
+        "examinations-p001-c003"
+      ],
+      [
+        "grading-p006-c000"
+      ]
+    ],
+    "GEN017": [
+      [
+        "withdrawal-p003-c001",
+        "withdrawal-p003-c002",
+        "withdrawal-p003-c003"
+      ],
+      [
+        "attendance-p001-c004",
+        "attendance-p001-c005"
+      ]
+    ],
+    "DEV021": [
+      [
+        "attendance-p001-c005"
+      ],
+      [
+        "withdrawal-p002-c001",
+        "withdrawal-p002-c002"
+      ]
+    ],
+    "GEN019": [
+      [
+        "registration-p003-c004"
+      ],
+      [
+        "academic_forgiveness-p001-c001",
+        "academic_forgiveness-p001-c002",
+        "academic_forgiveness-p001-c003",
+        "academic_forgiveness-p001-c004",
+        "academic_forgiveness-p001-c005"
+      ]
+    ],
+    "DEV050": [
+      [
+        "examinations-p003-c000"
+      ],
+      [
+        "attendance-p003-c002",
+        "attendance-p003-c003"
+      ]
+    ],
+    "DEV046": [
+      [
+        "academic_standing-p002-c001",
+        "academic_standing-p002-c002"
+      ],
+      [
+        "academic_standing-p003-c000"
+      ]
+    ],
+    "DEV018": [
+      [
+        "attendance-p001-c005"
+      ],
+      [
+        "attendance-p003-c005"
+      ]
+    ]
+  },
+  "methods": {
+    "bm25": {
+      "any_evidence_hit_at_5": 19,
+      "evidence_group_hits": 24,
+      "evidence_group_total": 36,
+      "single_section_hit_at_5": 9,
+      "both_section_hit_at_5": 5,
+      "details": [
+        {
+          "question_id": "DEV009",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p002-c005",
+            "grading-p002-c000",
+            "attendance-p002-c004",
+            "attendance-p002-c002",
+            "examinations-p003-c000"
+          ]
+        },
+        {
+          "question_id": "DEV018",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p003-c005",
+            "attendance-p004-c001",
+            "withdrawal-p003-c003",
+            "syllabus-p003-c001",
+            "syllabus-p003-c000"
+          ]
+        },
+        {
+          "question_id": "DEV019",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c000",
+            "withdrawal-p002-c003",
+            "withdrawal-p003-c003",
+            "withdrawal-p003-c004",
+            "prior_learning-p003-c001"
+          ]
+        },
+        {
+          "question_id": "DEV021",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p002-c000",
+            "withdrawal-p002-c003",
+            "grading-p005-c003",
+            "withdrawal-p002-c001",
+            "grading-p007-c001"
+          ]
+        },
+        {
+          "question_id": "DEV023",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "retroactive_withdrawal-p001-c003",
+            "withdrawal-p003-c003",
+            "withdrawal-p003-c002",
+            "grading-p003-c003",
+            "attendance-p002-c000"
+          ]
+        },
+        {
+          "question_id": "DEV032",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "academic_standing-p002-c004",
+            "academic_standing-p002-c001",
+            "grading-p005-c002",
+            "grading-p011-c000",
+            "academic_standing-p002-c002"
+          ]
+        },
+        {
+          "question_id": "DEV033",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "academic_standing-p002-c005",
+            "academic_standing-p003-c000",
+            "grading-p007-c000",
+            "grading-p006-c007",
+            "academic_standing-p002-c006"
+          ]
+        },
+        {
+          "question_id": "DEV045",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p003-c000",
+            "attendance-p003-c001",
+            "attendance-p001-c005",
+            "syllabus-p001-c004",
+            "attendance-p002-c007"
+          ]
+        },
+        {
+          "question_id": "DEV046",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "academic_standing-p002-c002",
+            "academic_standing-p002-c001",
+            "academic_standing-p003-c000",
+            "academic_standing-p003-c001",
+            "registration-p003-c004"
+          ]
+        },
+        {
+          "question_id": "DEV048",
+          "hits": [
+            false,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "syllabus-p002-c000",
+            "syllabus-p002-c001",
+            "attendance-p003-c005",
+            "grading-p003-c000",
+            "attendance-p002-c005"
+          ]
+        },
+        {
+          "question_id": "DEV049",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "examinations-p001-c003",
+            "examinations-p002-c000",
+            "examinations-p002-c001",
+            "grading-p007-c002",
+            "attendance-p003-c000"
+          ]
+        },
+        {
+          "question_id": "DEV050",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p002-c005",
+            "attendance-p002-c004",
+            "examinations-p003-c000",
+            "attendance-p003-c002",
+            "attendance-p004-c003"
+          ]
+        },
+        {
+          "question_id": "GEN002",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p002-c000",
+            "withdrawal-p003-c004",
+            "withdrawal-p003-c003",
+            "grading-p005-c005",
+            "grading-p005-c003"
+          ]
+        },
+        {
+          "question_id": "GEN003",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p006-c004",
+            "grading-p006-c006",
+            "grading-p006-c005",
+            "academic_standing-p003-c004",
+            "grading-p004-c002"
+          ]
+        },
+        {
+          "question_id": "GEN004",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p002-c006",
+            "attendance-p002-c007",
+            "attendance-p002-c005",
+            "examinations-p002-c004",
+            "grading-p002-c000"
+          ]
+        },
+        {
+          "question_id": "GEN007",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c001",
+            "examinations-p002-c002",
+            "retroactive_withdrawal-p001-c004",
+            "retroactive_withdrawal-p001-c003",
+            "withdrawal-p002-c000"
+          ]
+        },
+        {
+          "question_id": "GEN017",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c003",
+            "grading-p002-c000",
+            "withdrawal-p003-c002",
+            "attendance-p003-c005",
+            "attendance-p001-c005"
+          ]
+        },
+        {
+          "question_id": "GEN019",
+          "hits": [
+            false,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p005-c003",
+            "grading-p002-c000",
+            "academic_standing-p004-c001",
+            "academic_standing-p004-c000",
+            "prior_learning-p002-c002"
+          ]
+        },
+        {
+          "question_id": "GEN022",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "registration-p002-c001",
+            "withdrawal-p002-c000",
+            "withdrawal-p003-c001",
+            "withdrawal-p002-c001",
+            "examinations-p003-c001"
+          ]
+        },
+        {
+          "question_id": "GEN023",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "retroactive_withdrawal-p001-c003",
+            "retroactive_withdrawal-p001-c001",
+            "grading-p002-c005",
+            "withdrawal-p001-c005",
+            "withdrawal-p003-c003"
+          ]
+        },
+        {
+          "question_id": "SIN009",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "syllabus-p001-c001",
+            "syllabus-p003-c000",
+            "syllabus-p003-c001",
+            "attendance-p003-c004",
+            "attendance-p001-c005"
+          ]
+        },
+        {
+          "question_id": "SIN010",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p005-c003",
+            "syllabus-p004-c000",
+            "withdrawal-p003-c004",
+            "attendance-p004-c000",
+            "withdrawal-p003-c003"
+          ]
+        },
+        {
+          "question_id": "SIN016",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "prior_learning-p002-c002",
+            "prior_learning-p002-c005",
+            "prior_learning-p002-c003",
+            "prior_learning-p002-c000",
+            "grading-p008-c001"
+          ]
+        },
+        {
+          "question_id": "SIN021",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "prior_learning-p002-c001",
+            "prior_learning-p002-c004",
+            "prior_learning-p002-c003",
+            "grading-p005-c005",
+            "prior_learning-p003-c002"
+          ]
+        }
+      ]
+    },
+    "dense": {
+      "any_evidence_hit_at_5": 20,
+      "evidence_group_hits": 26,
+      "evidence_group_total": 36,
+      "single_section_hit_at_5": 8,
+      "both_section_hit_at_5": 6,
+      "details": [
+        {
+          "question_id": "DEV009",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "examinations-p003-c000",
+            "examinations-p001-c003",
+            "examinations-p001-c002",
+            "examinations-p002-c000",
+            "examinations-p002-c001"
+          ]
+        },
+        {
+          "question_id": "DEV018",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p003-c005",
+            "attendance-p004-c003",
+            "attendance-p004-c000",
+            "attendance-p001-c006",
+            "attendance-p002-c007"
+          ]
+        },
+        {
+          "question_id": "DEV019",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c000",
+            "withdrawal-p002-c004",
+            "withdrawal-p002-c003",
+            "withdrawal-p001-c004",
+            "withdrawal-p004-c000"
+          ]
+        },
+        {
+          "question_id": "DEV021",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p002-c002",
+            "withdrawal-p002-c001",
+            "withdrawal-p002-c004",
+            "withdrawal-p001-c004",
+            "withdrawal-p002-c000"
+          ]
+        },
+        {
+          "question_id": "DEV023",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "retroactive_withdrawal-p001-c003",
+            "withdrawal-p003-c003",
+            "withdrawal-p003-c001",
+            "retroactive_withdrawal-p001-c002",
+            "withdrawal-p001-c004"
+          ]
+        },
+        {
+          "question_id": "DEV032",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p005-c002",
+            "academic_standing-p002-c001",
+            "grading-p005-c003",
+            "grading-p003-c005",
+            "grading-p010-c002"
+          ]
+        },
+        {
+          "question_id": "DEV033",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "academic_standing-p003-c000",
+            "academic_standing-p003-c001",
+            "academic_standing-p003-c005",
+            "academic_standing-p004-c000",
+            "academic_standing-p004-c001"
+          ]
+        },
+        {
+          "question_id": "DEV045",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p003-c001",
+            "attendance-p003-c000",
+            "examinations-p002-c005",
+            "examinations-p002-c002",
+            "examinations-p002-c004"
+          ]
+        },
+        {
+          "question_id": "DEV046",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "academic_standing-p002-c002",
+            "academic_standing-p003-c000",
+            "academic_standing-p003-c001",
+            "academic_standing-p003-c003",
+            "academic_standing-p002-c001"
+          ]
+        },
+        {
+          "question_id": "DEV048",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "syllabus-p001-c003",
+            "syllabus-p002-c000",
+            "examinations-p002-c000",
+            "attendance-p001-c005",
+            "examinations-p001-c002"
+          ]
+        },
+        {
+          "question_id": "DEV049",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "examinations-p001-c003",
+            "examinations-p001-c002",
+            "grading-p006-c000",
+            "examinations-p002-c000",
+            "examinations-p001-c004"
+          ]
+        },
+        {
+          "question_id": "DEV050",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "examinations-p003-c000",
+            "examinations-p002-c005",
+            "examinations-p002-c004",
+            "examinations-p002-c003",
+            "examinations-p002-c002"
+          ]
+        },
+        {
+          "question_id": "GEN002",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p005-c005",
+            "grading-p005-c006",
+            "grading-p005-c004",
+            "grading-p005-c003",
+            "grading-p005-c007"
+          ]
+        },
+        {
+          "question_id": "GEN003",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p006-c006",
+            "grading-p006-c005",
+            "grading-p006-c004",
+            "grading-p007-c000",
+            "grading-p007-c002"
+          ]
+        },
+        {
+          "question_id": "GEN004",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p002-c006",
+            "attendance-p002-c007",
+            "attendance-p003-c005",
+            "attendance-p002-c005",
+            "attendance-p001-c003"
+          ]
+        },
+        {
+          "question_id": "GEN007",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c001",
+            "withdrawal-p003-c003",
+            "withdrawal-p002-c004",
+            "withdrawal-p001-c004",
+            "attendance-p004-c000"
+          ]
+        },
+        {
+          "question_id": "GEN017",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p004-c000",
+            "withdrawal-p003-c003",
+            "withdrawal-p001-c004",
+            "retroactive_withdrawal-p001-c003",
+            "retroactive_withdrawal-p001-c002"
+          ]
+        },
+        {
+          "question_id": "GEN019",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p010-c002",
+            "academic_forgiveness-p001-c004",
+            "registration-p003-c005",
+            "grading-p010-c001",
+            "registration-p003-c004"
+          ]
+        },
+        {
+          "question_id": "GEN022",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "registration-p002-c001",
+            "registration-p002-c002",
+            "attendance-p003-c002",
+            "attendance-p001-c005",
+            "examinations-p003-c001"
+          ]
+        },
+        {
+          "question_id": "GEN023",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "retroactive_withdrawal-p001-c003",
+            "retroactive_withdrawal-p001-c002",
+            "grading-p002-c005",
+            "withdrawal-p003-c006",
+            "withdrawal-p001-c005"
+          ]
+        },
+        {
+          "question_id": "SIN009",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "syllabus-p001-c004",
+            "syllabus-p003-c005",
+            "syllabus-p001-c001",
+            "syllabus-p001-c003",
+            "syllabus-p003-c004"
+          ]
+        },
+        {
+          "question_id": "SIN010",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "syllabus-p003-c005",
+            "syllabus-p001-c004",
+            "syllabus-p001-c003",
+            "syllabus-p001-c002",
+            "attendance-p001-c004"
+          ]
+        },
+        {
+          "question_id": "SIN016",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "prior_learning-p002-c002",
+            "prior_learning-p002-c005",
+            "prior_learning-p001-c003",
+            "prior_learning-p002-c003",
+            "prior_learning-p002-c004"
+          ]
+        },
+        {
+          "question_id": "SIN021",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "prior_learning-p002-c003",
+            "prior_learning-p002-c002",
+            "prior_learning-p006-c000",
+            "prior_learning-p002-c004",
+            "prior_learning-p002-c001"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "any_evidence_hit_at_5": 22,
+      "evidence_group_hits": 27,
+      "evidence_group_total": 36,
+      "single_section_hit_at_5": 10,
+      "both_section_hit_at_5": 5,
+      "details": [
+        {
+          "question_id": "DEV009",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "examinations-p003-c000",
+            "attendance-p002-c005",
+            "grading-p002-c000",
+            "examinations-p001-c003",
+            "examinations-p002-c000"
+          ]
+        },
+        {
+          "question_id": "DEV018",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p003-c005",
+            "attendance-p004-c003",
+            "attendance-p004-c001",
+            "withdrawal-p003-c003",
+            "attendance-p001-c006"
+          ]
+        },
+        {
+          "question_id": "DEV019",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c000",
+            "withdrawal-p002-c003",
+            "withdrawal-p002-c004",
+            "withdrawal-p003-c003",
+            "withdrawal-p003-c004"
+          ]
+        },
+        {
+          "question_id": "DEV021",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p002-c002",
+            "grading-p002-c000",
+            "withdrawal-p002-c001",
+            "withdrawal-p002-c003",
+            "grading-p005-c003"
+          ]
+        },
+        {
+          "question_id": "DEV023",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "retroactive_withdrawal-p001-c003",
+            "withdrawal-p003-c003",
+            "withdrawal-p003-c002",
+            "withdrawal-p003-c001",
+            "retroactive_withdrawal-p001-c002"
+          ]
+        },
+        {
+          "question_id": "DEV032",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p005-c002",
+            "academic_standing-p002-c004",
+            "academic_standing-p002-c001",
+            "grading-p005-c003",
+            "grading-p011-c000"
+          ]
+        },
+        {
+          "question_id": "DEV033",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "academic_standing-p003-c000",
+            "academic_standing-p002-c005",
+            "academic_standing-p003-c001",
+            "academic_standing-p002-c006",
+            "grading-p007-c000"
+          ]
+        },
+        {
+          "question_id": "DEV045",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p003-c000",
+            "attendance-p003-c001",
+            "attendance-p001-c005",
+            "examinations-p002-c005",
+            "attendance-p002-c007"
+          ]
+        },
+        {
+          "question_id": "DEV046",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "academic_standing-p002-c002",
+            "academic_standing-p003-c000",
+            "academic_standing-p002-c001",
+            "academic_standing-p003-c001",
+            "academic_standing-p003-c003"
+          ]
+        },
+        {
+          "question_id": "DEV048",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "syllabus-p002-c000",
+            "syllabus-p001-c003",
+            "syllabus-p002-c001",
+            "attendance-p003-c005",
+            "attendance-p001-c005"
+          ]
+        },
+        {
+          "question_id": "DEV049",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "examinations-p001-c003",
+            "examinations-p002-c000",
+            "examinations-p001-c002",
+            "examinations-p002-c001",
+            "examinations-p001-c004"
+          ]
+        },
+        {
+          "question_id": "DEV050",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "examinations-p003-c000",
+            "attendance-p002-c005",
+            "examinations-p002-c005",
+            "attendance-p002-c004",
+            "attendance-p003-c002"
+          ]
+        },
+        {
+          "question_id": "GEN002",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p005-c005",
+            "grading-p002-c000",
+            "grading-p005-c006",
+            "withdrawal-p003-c004",
+            "grading-p005-c004"
+          ]
+        },
+        {
+          "question_id": "GEN003",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p006-c006",
+            "grading-p006-c004",
+            "grading-p006-c005",
+            "grading-p007-c000",
+            "grading-p007-c002"
+          ]
+        },
+        {
+          "question_id": "GEN004",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "attendance-p002-c006",
+            "attendance-p002-c007",
+            "attendance-p002-c005",
+            "attendance-p003-c005",
+            "attendance-p001-c003"
+          ]
+        },
+        {
+          "question_id": "GEN007",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c001",
+            "examinations-p002-c002",
+            "withdrawal-p003-c003",
+            "retroactive_withdrawal-p001-c004",
+            "withdrawal-p002-c004"
+          ]
+        },
+        {
+          "question_id": "GEN017",
+          "hits": [
+            true,
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "withdrawal-p003-c003",
+            "attendance-p004-c000",
+            "grading-p002-c000",
+            "withdrawal-p003-c002",
+            "withdrawal-p001-c004"
+          ]
+        },
+        {
+          "question_id": "GEN019",
+          "hits": [
+            false,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p010-c002",
+            "grading-p005-c003",
+            "academic_forgiveness-p001-c004",
+            "grading-p002-c000",
+            "academic_standing-p004-c001"
+          ]
+        },
+        {
+          "question_id": "GEN022",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "registration-p002-c001",
+            "withdrawal-p002-c000",
+            "registration-p002-c002",
+            "attendance-p003-c002",
+            "examinations-p003-c001"
+          ]
+        },
+        {
+          "question_id": "GEN023",
+          "hits": [
+            true,
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "retroactive_withdrawal-p001-c003",
+            "retroactive_withdrawal-p001-c001",
+            "grading-p002-c005",
+            "retroactive_withdrawal-p001-c002",
+            "withdrawal-p001-c005"
+          ]
+        },
+        {
+          "question_id": "SIN009",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "syllabus-p001-c001",
+            "syllabus-p001-c004",
+            "syllabus-p003-c000",
+            "syllabus-p003-c005",
+            "syllabus-p003-c001"
+          ]
+        },
+        {
+          "question_id": "SIN010",
+          "hits": [
+            false
+          ],
+          "retrieved_chunk_ids": [
+            "grading-p005-c003",
+            "syllabus-p003-c005",
+            "syllabus-p004-c000",
+            "syllabus-p001-c004",
+            "attendance-p001-c004"
+          ]
+        },
+        {
+          "question_id": "SIN016",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "prior_learning-p002-c002",
+            "prior_learning-p002-c005",
+            "prior_learning-p002-c003",
+            "prior_learning-p001-c003",
+            "prior_learning-p002-c000"
+          ]
+        },
+        {
+          "question_id": "SIN021",
+          "hits": [
+            true
+          ],
+          "retrieved_chunk_ids": [
+            "prior_learning-p002-c003",
+            "prior_learning-p002-c001",
+            "prior_learning-p002-c004",
+            "prior_learning-p002-c002",
+            "prior_learning-p006-c000"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "sample_id": "01",
+    "question_id": "DEV024",
+    "method": "dense"
+  },
+  {
+    "sample_id": "02",
+    "question_id": "GEN024",
+    "method": "bm25"
+  },
+  {
+    "sample_id": "03",
+    "question_id": "DEV060",
+    "method": "hybrid"
+  },
+  {
+    "sample_id": "04",
+    "question_id": "DEV011",
+    "method": "no_retrieval"
+  },
+  {
+    "sample_id": "05",
+    "question_id": "DEV022",
+    "method": "bm25"
+  },
+  {
+    "sample_id": "06",
+    "question_id": "DEV006",
+    "method": "no_retrieval"
+  },
+  {
+    "sample_id": "07",
+    "question_id": "DEV021",
+    "method": "no_retrieval"
+  },
+  {
+    "sample_id": "08",
+    "question_id": "DEV012",
+    "method": "dense"
+  },
+  {
+    "sample_id": "09",
+    "question_id": "DEV050",
+    "method": "hybrid"
+  },
+  {
+    "sample_id": "10",
+    "question_id": "DEV030",
+    "method": "bm25"
+  },
+  {
+    "sample_id": "11",
+    "question_id": "DEV023",
+    "method": "refusal"
+  },
+  {
+    "sample_id": "12",
+    "question_id": "SIN013",
+    "method": "no_retrieval"
+  },
+  {
+    "sample_id": "13",
+    "question_id": "GEN015",
+    "method": "hybrid"
+  },
+  {
+    "sample_id": "14",
+    "question_id": "GEN026",
+    "method": "dense"
+  },
+  {
+    "sample_id": "15",
+    "question_id": "DEV036",
+    "method": "bm25"
+  }
+]

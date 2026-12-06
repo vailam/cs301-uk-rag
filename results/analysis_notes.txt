@@ -1,0 +1,11 @@
+CS301 evaluation analysis artifacts
+
+answer_grades.jsonl: provisional answer grades for all 600 responses; human grades preserved and remaining grades identified by provenance. Four ambiguous questions are flagged REVIEW.
+provisional_metrics.json: aggregate answer/refusal/latency metrics, full and held-out.
+cs301_human_grading_sample_graded.txt and cs301_human_sample_key.json: 15 human calibration judgments and response identity mapping.
+retrieval_sample_metrics.py and retrieval_sample_metrics.json: reproducible sampled evidence-group recall on 24 questions (12 single-section, 12 two-section; seed 301). Gold groups were AI-assisted annotations based on the corpus. Recall is the fraction of annotated evidence groups with at least one matching chunk in the top 5, not exhaustive exact passage recall or proof that every needed fact is retrieved.
+Citation support: among nine applicable responses in the deliberately stratified hand-graded sample, five were fully supported, two partially supported, and two unsupported. Six were not applicable. These sample results are descriptive, not an estimate of population citation accuracy. Remaining citation support grades are incomplete.
+AI-assisted answer grading has not been independently validated on a blinded human/AI agreement set; the human sample was reviewed before the AI-assisted pass.
+
+To recalculate sampled retrieval metrics from the repository root:
+python results/retrieval_sample_metrics.py results/evaluation.jsonl

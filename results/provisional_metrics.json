@@ -1,0 +1,172 @@
+{
+  "all": {
+    "refusal": {
+      "n_total": 120,
+      "n_scored": 116,
+      "n_review": 4,
+      "grade_counts": {
+        "I": 95,
+        "R": 21
+      },
+      "fully_correct_rate": 0.1810344827586207,
+      "answerable_fully_correct_rate": 0.0,
+      "answerable_coverage": 0.0,
+      "mistaken_refusal_rate": 1.0,
+      "unanswerable_refusal_rate": 1.0,
+      "median_latency_seconds": 0.0
+    },
+    "no_retrieval": {
+      "n_total": 120,
+      "n_scored": 116,
+      "n_review": 4,
+      "grade_counts": {
+        "I": 87,
+        "R": 21,
+        "C": 3,
+        "P": 5
+      },
+      "fully_correct_rate": 0.20689655172413793,
+      "answerable_fully_correct_rate": 0.031578947368421054,
+      "answerable_coverage": 0.15789473684210525,
+      "mistaken_refusal_rate": 0.8421052631578947,
+      "unanswerable_refusal_rate": 1.0,
+      "median_latency_seconds": 2.26075
+    },
+    "bm25": {
+      "n_total": 120,
+      "n_scored": 116,
+      "n_review": 4,
+      "grade_counts": {
+        "P": 20,
+        "C": 41,
+        "R": 19,
+        "I": 36
+      },
+      "fully_correct_rate": 0.5172413793103449,
+      "answerable_fully_correct_rate": 0.43157894736842106,
+      "answerable_coverage": 0.6736842105263158,
+      "mistaken_refusal_rate": 0.3263157894736842,
+      "unanswerable_refusal_rate": 0.9047619047619048,
+      "median_latency_seconds": 2.78635
+    },
+    "dense": {
+      "n_total": 120,
+      "n_scored": 116,
+      "n_review": 4,
+      "grade_counts": {
+        "C": 53,
+        "R": 19,
+        "P": 18,
+        "I": 26
+      },
+      "fully_correct_rate": 0.6206896551724138,
+      "answerable_fully_correct_rate": 0.5578947368421052,
+      "answerable_coverage": 0.8,
+      "mistaken_refusal_rate": 0.2,
+      "unanswerable_refusal_rate": 0.9047619047619048,
+      "median_latency_seconds": 2.8799
+    },
+    "hybrid": {
+      "n_total": 120,
+      "n_scored": 116,
+      "n_review": 4,
+      "grade_counts": {
+        "C": 58,
+        "R": 18,
+        "P": 17,
+        "I": 23
+      },
+      "fully_correct_rate": 0.6551724137931034,
+      "answerable_fully_correct_rate": 0.6105263157894737,
+      "answerable_coverage": 0.8421052631578947,
+      "mistaken_refusal_rate": 0.15789473684210525,
+      "unanswerable_refusal_rate": 0.8571428571428571,
+      "median_latency_seconds": 2.8205999999999998
+    }
+  },
+  "held_out": {
+    "refusal": {
+      "n_total": 117,
+      "n_scored": 113,
+      "n_review": 4,
+      "grade_counts": {
+        "I": 93,
+        "R": 20
+      },
+      "fully_correct_rate": 0.17699115044247787,
+      "answerable_fully_correct_rate": 0.0,
+      "answerable_coverage": 0.0,
+      "mistaken_refusal_rate": 1.0,
+      "unanswerable_refusal_rate": 1.0,
+      "median_latency_seconds": 0.0
+    },
+    "no_retrieval": {
+      "n_total": 117,
+      "n_scored": 113,
+      "n_review": 4,
+      "grade_counts": {
+        "I": 85,
+        "C": 3,
+        "R": 20,
+        "P": 5
+      },
+      "fully_correct_rate": 0.20353982300884957,
+      "answerable_fully_correct_rate": 0.03225806451612903,
+      "answerable_coverage": 0.16129032258064516,
+      "mistaken_refusal_rate": 0.8387096774193549,
+      "unanswerable_refusal_rate": 1.0,
+      "median_latency_seconds": 2.2608
+    },
+    "bm25": {
+      "n_total": 117,
+      "n_scored": 113,
+      "n_review": 4,
+      "grade_counts": {
+        "C": 40,
+        "I": 36,
+        "P": 19,
+        "R": 18
+      },
+      "fully_correct_rate": 0.5132743362831859,
+      "answerable_fully_correct_rate": 0.43010752688172044,
+      "answerable_coverage": 0.6666666666666666,
+      "mistaken_refusal_rate": 0.3333333333333333,
+      "unanswerable_refusal_rate": 0.9,
+      "median_latency_seconds": 2.7908
+    },
+    "dense": {
+      "n_total": 117,
+      "n_scored": 113,
+      "n_review": 4,
+      "grade_counts": {
+        "C": 52,
+        "P": 18,
+        "I": 25,
+        "R": 18
+      },
+      "fully_correct_rate": 0.6194690265486725,
+      "answerable_fully_correct_rate": 0.5591397849462365,
+      "answerable_coverage": 0.8064516129032258,
+      "mistaken_refusal_rate": 0.1935483870967742,
+      "unanswerable_refusal_rate": 0.9,
+      "median_latency_seconds": 2.8817
+    },
+    "hybrid": {
+      "n_total": 117,
+      "n_scored": 113,
+      "n_review": 4,
+      "grade_counts": {
+        "C": 56,
+        "P": 17,
+        "I": 23,
+        "R": 17
+      },
+      "fully_correct_rate": 0.6460176991150443,
+      "answerable_fully_correct_rate": 0.6021505376344086,
+      "answerable_coverage": 0.8387096774193549,
+      "mistaken_refusal_rate": 0.16129032258064516,
+      "unanswerable_refusal_rate": 0.85,
+      "median_latency_seconds": 2.8276
+    }
+  }
+}
